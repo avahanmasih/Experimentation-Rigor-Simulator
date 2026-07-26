@@ -162,3 +162,6 @@
 
 *proof the numbers behave as predicted → integration into the live tool.*
 
+## License
+
+MIT — see [LICENSE](LICENSE) for details.
